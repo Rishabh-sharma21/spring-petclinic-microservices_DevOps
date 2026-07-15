@@ -1,1 +1,32 @@
-# Create your GitHub Actions pipeline here
+name: Test Self Hosted Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: self-hosted
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Print Computer Name
+        run: hostname
+
+      - name: Print Current Directory
+        run: pwd
+
+      - name: Check Java
+        run: java -version
+
+      - name: Check Maven
+        run: mvn -version
+
+      - name: Check Docker
+        run: docker version
+
+      - name: Check Kubectl
+        run: kubectl version --client
+
+      - name: Check Kubernetes Cluster
+        run: kubectl get nodes# Create your GitHub Actions pipeline here
