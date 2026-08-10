@@ -12,7 +12,7 @@ This document serves as a brief guide to Maven, the structure of `pom.xml`, and 
 
 ---
 
-## 2. Structure of `pom.xml`
+# 2. Structure of `pom.xml`
 **POM** stands for **Project Object Model**. The `pom.xml` file is an XML file at the root of a Maven project containing all the configuration details Maven needs.
 
 ### Key Components
